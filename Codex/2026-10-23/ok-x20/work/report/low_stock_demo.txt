@@ -1,0 +1,32 @@
+CONTACT DIRECTORY & STOCK TRACKER
+Python console application | local JSON storage
+
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: 
+STOCK TRACKER
+1. List products
+2. Add product
+3. Update product details
+4. Adjust stock quantity
+5. Low-stock report
+0. Back
+Choose an option: 
+LOW-STOCK REPORT
+USB-016: 16 GB USB Drive - 4 units (reorder at 5)
+
+STOCK TRACKER
+1. List products
+2. Add product
+3. Update product details
+4. Adjust stock quantity
+5. Low-stock report
+0. Back
+Choose an option: 
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: Data saved. Thank you for using the tracker.

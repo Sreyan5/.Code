@@ -1,0 +1,8 @@
+CONTACT DIRECTORY & STOCK TRACKER
+Python console application | local JSON storage
+
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: Data saved. Thank you for using the tracker.

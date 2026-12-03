@@ -1,0 +1,34 @@
+CONTACT DIRECTORY & STOCK TRACKER
+Python console application | local JSON storage
+
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: 
+CONTACTS
+1. List contacts
+2. Add contact
+3. Search contact
+4. Update contact
+5. Delete contact
+0. Back
+Choose an option: 
+CONTACT DIRECTORY
+NAME                   PHONE              CATEGORY       EMAIL
+Riya Sharma            +91-90000-10001    Supplier       riya.sharma@example.com
+Arjun Sen              +91-90000-10002    Customer       arjun.sen@example.com
+
+CONTACTS
+1. List contacts
+2. Add contact
+3. Search contact
+4. Update contact
+5. Delete contact
+0. Back
+Choose an option: 
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: Data saved. Thank you for using the tracker.

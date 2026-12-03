@@ -1,0 +1,45 @@
+CONTACT DIRECTORY & STOCK TRACKER
+Python console application | local JSON storage
+
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: 
+STOCK TRACKER
+1. List products
+2. Add product
+3. Update product details
+4. Adjust stock quantity
+5. Low-stock report
+0. Back
+Choose an option: SKU to adjust: Quantity change (use a minus sign for a sale): Stock updated: A4 Notebook now has 9 units.
+
+STOCK TRACKER
+1. List products
+2. Add product
+3. Update product details
+4. Adjust stock quantity
+5. Low-stock report
+0. Back
+Choose an option: 
+STOCK REGISTER
+SKU          PRODUCT                     PRICE     QTY   REORDER       VALUE STATUS
+PEN-001      Blue Ball Pen               10.00      40        15      400.00 OK
+NOTE-010     A4 Notebook                 55.00       9        10      495.00 LOW STOCK
+USB-016      16 GB USB Drive            450.00       4         5     1800.00 LOW STOCK
+Inventory value: Rs. 2695.00
+
+STOCK TRACKER
+1. List products
+2. Add product
+3. Update product details
+4. Adjust stock quantity
+5. Low-stock report
+0. Back
+Choose an option: 
+MAIN MENU
+1. Contact directory
+2. Stock tracker
+0. Save and exit
+Choose an option: Data saved. Thank you for using the tracker.
